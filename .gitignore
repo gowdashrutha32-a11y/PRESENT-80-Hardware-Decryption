@@ -1,0 +1,17 @@
+﻿PRESENT-80.cache/
+PRESENT-80.hw/
+PRESENT-80.ip_user_files/
+PRESENT-80.runs/
+PRESENT-80.sim/
+PRESENT-80.srcs/
+.Xil/
+*.jou
+*.log
+*.str
+*.wdb
+*.dmp
+*.pb
+Thumbs.db
+.DS_Store
+desktop.ini
+.vscode/
